@@ -1,0 +1,161 @@
+ [
+{
+"stop name": "Tirur bus stand",
+"latitude": 10.918188,
+"longitude": 75.9248477,
+"time difference": 5
+},
+{
+"stop name": "Thazhepalam",
+"latitude": 10.9123488,
+"longitude": 75.9192942,
+"stopTime": "",
+"time difference": 5
+},
+{
+"stop name": "Pongottukulam",
+"latitude": 10.9083502,
+"longitude": 75.9204388,
+"stopTime": "",
+"time difference": 4
+},
+{
+"stop name": "Kg padi",
+"latitude": 10.90604,
+"longitude": 75.9210088,
+"stopTime": "",
+"time difference": 6
+},
+{
+"stop name": "Pottathapadi",
+"latitude": 10.9025588,
+"longitude": 75.9227422,
+"stopTime": "",
+"time difference": 4
+},
+{
+"stop name": "Police Line",
+"latitude": 10.9008857,
+"longitude": 75.9258026,
+"stopTime": "",
+"time difference": 6
+},
+{
+"stop name": "Panjami",
+"latitude": 10.8990358,
+"longitude": 75.9262005,
+"stopTime": "",
+"time difference": 7
+},
+{
+"stop name": "Thekkemuri",
+"latitude": 10.8965214,
+"longitude": 75.9274699,
+"stopTime": "",
+"time difference": 3
+},
+{
+"stop name": "Boys school",
+"latitude": 10.8954491,
+"longitude": 75.9277693,
+"stopTime": "",
+"time difference": 6
+},
+{
+"stop name": "Bp Angadi",
+"latitude": 10.8889322,
+"longitude": 75.9299365,
+"stopTime": "",
+"time difference": 5
+},
+{
+"stop name": "By pass",
+"latitude": 10.8885816,
+"longitude": 75.930432,
+"stopTime": "",
+"time difference": 3
+},
+{
+"stop name": "Kannamkulam",
+"latitude": 10.8829515,
+"longitude": 75.9423551,
+"stopTime": "",
+"time difference": 6
+},
+{
+"stop name": "Musliyerangadi",
+"latitude": 10.8814716,
+"longitude": 75.9455667,
+"stopTime": "",
+"time difference": 6
+},
+{
+"stop name": "Kolupalam",
+"latitude": 10.8808875,
+"longitude": 75.9483609,
+"stopTime": "",
+"time difference": 7
+},
+{
+"stop name": "Karathur",
+"latitude": 10.8737875,
+"longitude": 75.9560388,
+"stopTime": "",
+"time difference": 5
+},
+{
+"stop name": "Ajithapadi",
+"latitude": 10.8672853,
+"longitude": 75.9674264,
+"stopTime": "",
+"time difference": 3
+},
+{
+"stop name": "Kodakkal",
+"latitude": 10.8638178,
+"longitude": 75.9710849,
+"stopTime": "",
+"time difference": 1
+},
+{
+"stop name": "Thirunavaya",
+"latitude": 10.8658905,
+"longitude": 75.9844705,
+"stopTime": "",
+"time difference": 4
+},
+{
+"stop name": "Thazhathara",
+"latitude": 10.8656478,
+"longitude": 75.9902235,
+"stopTime": "",
+"time difference": 3
+},
+{
+"stop name": "sakthi nagar",
+"latitude": 10.8669267,
+"longitude": 75.9936356,
+"stopTime": "",
+"time difference": 5
+},
+{
+"stop name": "Rangatoore",
+"latitude": 10.8674657,
+"longitude": 76.0013265,
+"stopTime": "",
+"time difference": 5
+},
+{
+"stop name": "Chembikkal",
+"latitude": 10.8640384,
+"longitude": 76.0143185,
+"stopTime": "",
+"time difference": 7
+},
+{
+"stop name": "kuttippuram bus stand",
+"latitude": 10.8443729,
+"longitude": 76.0337333,
+"time difference": 5
+}
+]
